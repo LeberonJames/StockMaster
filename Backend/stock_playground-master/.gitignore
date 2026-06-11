@@ -1,0 +1,13 @@
+*.db
+*config.yml
+*.pyc
+data/
+nbtest/
+report/
+__pycache__/
+build/
+dist/
+*.egg-info
+*.7z
+.cache/
+*json
